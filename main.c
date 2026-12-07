@@ -1,7 +1,4 @@
 /*
-name : shreya
-Addmission ID: 26018_229
-project name : Inverted search
 
 project description:
 File: inverted.c
